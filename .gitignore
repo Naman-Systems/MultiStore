@@ -1,0 +1,26 @@
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# local env / secrets
+.env
+.env.*
+
+# benchmark exports
+results/
+bench-*.csv
+bench-*.json
+
+# private notes, never pushed
+prep/
+project.md
+PROJECT.MD
+
+# editor / os cruft
+.DS_Store
+.idea/
+.vscode/
+
+# not part of this repo
+.claude/
