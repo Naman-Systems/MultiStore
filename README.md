@@ -31,7 +31,8 @@ npm install
 npm run bench             # runs the default workload against all three
 ```
 
-That's it. `docker compose down` when you're done.
+That's it. `docker compose down` when you're done. See [SETUP.md](SETUP.md) for
+detailed steps, configuration, and troubleshooting.
 
 Options:
 
